@@ -146,8 +146,11 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 #licznik { height: 360vh; }
 #licznik .sticky { display: flex; align-items: center; }
 #licznik .grid { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(24px, 5vw, 72px); align-items: center; width: 100%; padding-top: 48px; }
-.phone { --rot: -16deg; width: min(330px, 100%); max-height: 80vh; max-height: 80svh; margin-inline: auto; transform: perspective(1400px) rotateY(var(--rot)) rotateX(4deg); }
-.phone .glow { position: absolute; left: 2.2%; right: 2%; top: 65.7%; height: 18.3%; border-radius: 20px; box-shadow: 0 0 0 2px var(--meter), 0 0 50px 4px rgba(114,240,198,.45); opacity: var(--g, 0); }
+.phone { --rot: -16deg; width: min(330px, 100%, calc(80vh * 9 / 20.4)); width: min(330px, 100%, calc(80svh * 9 / 20.4)); margin-inline: auto; transform: perspective(1400px) rotateY(var(--rot)) rotateX(4deg); }
+.phone .shot { position: relative; flex: 0 0 auto; } /* wysokość = zrzut; nadmiar ucina .device-screen */
+.phone .shot img { display: block; height: auto; object-fit: initial; }
+/* ramka na wierszu „360 zł” zrzutu (1080×2400: y 1420–1596, czyli 59,2–66,5 %) */
+.phone .glow { position: absolute; left: 3.5%; right: 3.5%; top: 59.2%; height: 7.4%; /* % wysokości zrzutu: img ma naturalną wysokość */ border-radius: 14px; pointer-events: none; box-shadow: 0 0 0 2px var(--meter), 0 0 50px 4px rgba(114,240,198,.45); opacity: var(--g, 0); }
 .ledger h2 { font-size: clamp(32px, 4.2vw, 54px); margin-top: 10px; }
 .meter {
   margin-top: 26px; background: var(--meter-bg); border: 1.5px solid #12302a; border-radius: var(--radius);
