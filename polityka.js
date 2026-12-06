@@ -7,7 +7,7 @@
   const RM = root.classList.contains('rm');
 
   /* ---------- Język: przełącznik z i18n.js zmienia nagłówek i stopkę, dokument zostaje po polsku ---------- */
-  const T = {
+  const T = window.ppDocT || {
     uk: { note: 'Ця політика конфіденційності доступна лише польською мовою. Нижче — оригінальний текст.', title: 'Політика конфіденційності (польською) — Rejs OS', home: 'Головна сторінка', top: 'Нагору' },
     en: { note: 'This privacy policy is available in Polish only. The original text follows below.', title: 'Privacy policy (in Polish) — Rejs OS', home: 'Home page', top: 'Back to top' },
   };
