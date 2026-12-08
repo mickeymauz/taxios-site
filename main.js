@@ -7,7 +7,7 @@
   const ramp = (t) => ease(clamp(t));
   const DPR = Math.min(2, window.devicePixelRatio || 1);
   // Teksty scen z i18n.js (PL/UA/EN); bez niego zostaje polski
-  const PLT = { m0: 'utarg z aplikacji', m1: 'po prowizji platformy', m2: 'po czynszu za auto', m3: 'po paliwie', m4: 'zarobek po kosztach', cur: 'zł', 'b.new': 'Nowy kurs', 'b.end': 'Koniec kursu', 'b.saved': 'Kurs zapisany', min: 'min', km: 'km', dec: ',' };
+  const PLT = { m0: 'przychód brutto', m1: 'po prowizji platformy', m2: 'po czynszu za auto', m3: 'po paliwie', m4: 'zarobek po kosztach', cur: 'zł', 'b.new': 'Nowy kurs', 'b.end': 'Koniec kursu', 'b.saved': 'Kurs zapisany', min: 'min', km: 'km', dec: ',' };
   const t = (k) => (window.rejsI18n ? window.rejsI18n.t(k) : PLT[k]);
   let vw = innerWidth, vh = innerHeight;
 
@@ -151,11 +151,11 @@
     const phone = sec.querySelector('.phone');
     const lines = [...sec.querySelectorAll('.lines li')];
     const steps = [ // [od kiedy, kwota po kroku, klucz podpisu]
-      [0.04, 737, 'm0'],
-      [0.17, 553, 'm1'],
-      [0.3, 424, 'm2'],
-      [0.43, 372, 'm3'],
-      [0.56, 360, 'm4'],
+      [0.04, 1072, 'm0'],
+      [0.17, 757, 'm1'],
+      [0.3, 628, 'm2'],
+      [0.43, 578, 'm3'],
+      [0.56, 562, 'm4'],
     ];
     let last = '';
     return {
