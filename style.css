@@ -287,6 +287,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .pillars li.on { opacity: 1; transform: none; }
 .pillars b { font-family: var(--display); font-size: 19px; }
 .pillars span { color: var(--muted); font-size: 15px; }
+.ref-note { margin-top: 16px; max-width: 46ch; font-size: 14px; line-height: 1.45; }
 .more { margin-top: 18px; }
 .vault-stage { position: relative; width: min(540px, 100%); aspect-ratio: 1; margin-inline: auto; }
 .vault-phone { position: absolute; left: 50%; top: 50%; width: 30%; transform: translate(-50%, -50%); }
